@@ -2,4 +2,4 @@
 
 ◡◡⠀　⠀⠀　⠀ karl　or　riddler.　he/it.　16.　ndvergint.　taken.
 
-          ⠀⨾　dc, creepypasta, mcyt. 
+⠀⨾　dc, creepypasta, mcyt. 
