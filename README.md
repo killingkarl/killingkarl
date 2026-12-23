@@ -1,4 +1,4 @@
-![img](https://files.catbox.moe/3zyzle.png))
+![img](https://files.catbox.moe/3zyzle.png)
 
-◡◡⠀　⠀⠀　⠀ karl.　16.　ndvergint.　taken.
+◡◡⠀　⠀⠀　⠀ karl　or　riddler.　he/it.　16.　ndvergint.　taken.
           ⠀⨾　dc, creepypasta, mcyt. 
