@@ -1,5 +1,8 @@
-![???](https://files.catbox.moe/kbbrtu.png)
 
-◡◡⠀　⠀⠀　⠀ karl　or　riddler.　he/it.　16.　ndvergint.　taken.
+<p align="center">
+  <img src="https://files.catbox.moe/kbbrtu.png" alt="Alt text" width="100">
 
-⠀⨾　dc, creepypasta, mcyt. 
+◡◡⠀　⠀⠀　⠀ karl　or　riddler.　he/it.　16.　ndvergint.　taken.　5/12/22
+
+⠀⤷　dc, creepypasta, mcyt. 
+</p>
