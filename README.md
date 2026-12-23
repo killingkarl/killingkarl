@@ -4,7 +4,15 @@
 </p>
 
 <p align="center">
-◡◡⠀　⠀⠀　⠀ karl　or　riddler.　he/it.　16.　ndvergint.　taken.　5/12/22
-
-⠀⤷　dc, creepypasta, mcyt. 
+◡◡⠀　⠀⠀　⠀ karl　or　riddler.　he/it.　16.　
+<p align="center">
+  ndvergint.　taken.　5/12/22
+<p align="center">
+⠀dc, creepypasta, mcyt. 
+<p align="center">
+ dni t.r.a.s.h. & proship
+<p align="center">
+note: due to mental illness I may 
+<p align="center">
+  act weird, sorry in advance.
 </p>
