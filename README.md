@@ -1,10 +1,11 @@
-
 <p align="center">
   <img src="https://files.catbox.moe/kbbrtu.png" alt="Alt text" width="100">
 </p>
 
 <p align="center">
-◡◡⠀　⠀⠀　⠀ karl　or　riddler.　he/it.　16.　
+◡◡⠀　 karl　or　riddler　or　anon.
+<p align="center">
+  he/it.　16.　
 <p align="center">
   ndvergint.　taken.　5/12/22
 <p align="center">
