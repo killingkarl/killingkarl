@@ -1,3 +1,4 @@
-![img](https://cdn.discordapp.com/attachments/1241130753199181834/1585092447594217492/holy_1_50.jpeg?ex=6b2c67e1&is=6b2b1661&hm=b553240e786929a45216002c335967219a9d7344d61ae953bb18ed0f332980e5)
+![img](https://files.catbox.moe/3zyzle.png))
 
- karl.  16.  ndvergint.  taken 
+◡◡⠀　⠀⠀　⠀ karl.　16.　ndvergint.　taken.
+          ⠀⨾　dc, creepypasta, mcyt. 
