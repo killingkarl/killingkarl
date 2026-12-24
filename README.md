@@ -1,3 +1,6 @@
+<div align="center">
+  <img src="https://img.shields.io/badge/riddles solved-1-white?style=flat&labelColor=black">
+</div>
 <p align="center">
   <img src="https://files.catbox.moe/kbbrtu.png" alt="Alt text" width="100">
 </p>
