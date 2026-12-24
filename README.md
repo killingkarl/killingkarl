@@ -2,11 +2,11 @@
   <img src="https://img.shields.io/badge/coins⌒⌒-1-white?style=flat&labelColor=black">
 </div>
 <p align="center">
-  <img src="https://files.catbox.moe/kbbrtu.png" alt="Alt text" width="100">
+  <img src="https://files.catbox.moe/pds5s4.jpg" alt="Alt text" width="100">
 </p>
 
 <p align="center">
-◡◡⠀　 karl　or　riddler　or　anon.
+◡◡⠀　 karl　or　anonymous.
 <p align="center">
   he/it.　16.　
 <p align="center">
