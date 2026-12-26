@@ -1,8 +1,8 @@
 <div align="center">
-  <img src="https://img.shields.io/badge/coins⌒⌒-1-white?style=flat&labelColor=black">
+  <img src="https://img.shields.io/badge/riddles solved⌒⌒-1-white?style=flat&labelColor=black">
 </div>
 <p align="center">
-  <img src="https://imagepaste.org/i/2h4ems5y.jpg" alt="Alt text" width="100">
+  <img src="https://imagepaste.org/i/n663yf3m.jpg" alt="Alt text" width="100">
 </p>
 
 <p align="center">
