@@ -2,7 +2,7 @@
   <img src="https://img.shields.io/badge/coins⌒⌒-1-white?style=flat&labelColor=black">
 </div>
 <p align="center">
-  <img src="https://files.catbox.moe/tz1fpj.jpg" alt="Alt text" width="100">
+  <img src="https://imagepaste.org/i/2h4ems5y.jpg" alt="Alt text" width="100">
 </p>
 
 <p align="center">
